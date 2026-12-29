@@ -7541,6 +7541,33 @@
      ]
     },
     {
+     "id": "u12-b2-passing-movement-intro",
+     "age": "u12",
+     "block": "B2",
+     "area": "Passing & Movement",
+     "level": "intro",
+     "tracks": [
+      "rec"
+     ],
+     "bullets": [
+      "Get in front of goal when the ball is wide",
+      "From a wide spot, pass along the ground to a teammate in front of goal"
+     ]
+    },
+    {
+     "id": "u12-b3-defensive-decision-making-intro",
+     "age": "u12",
+     "block": "B3",
+     "area": "Defensive Decision-Making",
+     "level": "intro",
+     "tracks": [
+      "rec"
+     ],
+     "bullets": [
+      "Close down the wide player before the cross comes"
+     ]
+    },
+    {
      "id": "u12-b3-denying-the-finish-intro",
      "age": "u12",
      "block": "B3",
@@ -7551,9 +7578,9 @@
       "rec"
      ],
      "bullets": [
-      "Turn your shoulders and hips 45 to 90 degrees toward your own goal",
-      "Look for the ball, the nearest teammates and the nearest opponents in relation to your goal",
-      "Stay patient and do not commit too early, wait for teammates",
+      "Stand side-on so you can see the ball and your opponent",
+      "Check the ball, your teammates and the runners before you step",
+      "Hold your ground until help arrives, then go win it",
       "Block the shot when the opponent is in a scoring position"
      ]
     }
@@ -8447,7 +8474,6 @@
       "comp"
      ],
      "bullets": [
-      "Use inside foot or simple laces technique to finish",
       "Complete uncontested headers or rebounds",
       "Execute basic cutbacks or square passes"
      ]
@@ -8484,6 +8510,22 @@
       "Block the shot when the opponent is about to attempt on goal",
       "Turn your shoulders and hips 45 to 90 degrees toward your own goal",
       "Look for the ball, the nearest teammates and the nearest opponents in relation to your goal"
+     ]
+    },
+    {
+     "id": "u14-b1-shooting-intro",
+     "age": "u14",
+     "block": "B1",
+     "area": "Shooting",
+     "level": "intro",
+     "tracks": [
+      "rec",
+      "comp"
+     ],
+     "bullets": [
+      "Strike the ball cleanly with the inside foot and the laces",
+      "Shoot with either foot, not only the strong one",
+      "Keep the shot low and on target"
      ]
     }
    ],
@@ -9410,7 +9452,6 @@
       "comp"
      ],
      "bullets": [
-      "Use inside foot or simple laces technique to finish",
       "Complete uncontested headers or rebounds",
       "Execute basic cutbacks or square passes"
      ]
@@ -9927,7 +9968,8 @@
      "bullets": [
       "Decide when to step, delay, or recover based on the picture in front",
       "Shift as a unit toward the ball rather than making an individual decision",
-      "Deny penetration and force play into less dangerous areas"
+      "Deny penetration and force play into less dangerous areas",
+      "Deny the cross into space or to a player"
      ]
     },
     {
@@ -9956,9 +9998,9 @@
       "comp"
      ],
      "bullets": [
-      "Understand the difference between playing fast and recovering shape, and recognize which the moment demands",
-      "Choose action instead of freezing when the picture is unclear",
-      "Recognize that hesitation itself creates a disadvantage"
+      "Identify numbers-up or numbers-down situations in the transition moment",
+      "Recognize when space is available to attack immediately",
+      "Begin anticipating transition moments before they fully occur"
      ]
     },
     {
@@ -9987,9 +10029,9 @@
       "comp"
      ],
      "bullets": [
-      "Identify numbers-up or numbers-down situations in the transition moment",
-      "Recognize when space is available to attack immediately",
-      "Begin anticipating transition moments before they fully occur"
+      "Understand the difference between playing fast and recovering shape, and recognize which the moment demands",
+      "Choose action instead of freezing when the picture is unclear",
+      "Recognize that hesitation itself creates a disadvantage"
      ]
     },
     {
@@ -10206,7 +10248,6 @@
       "comp"
      ],
      "bullets": [
-      "Deny the cross into space or to a player",
       "Stop the opponent from passing or running to receive behind the defensive line"
      ]
     },
@@ -10224,6 +10265,51 @@
       "Defend the cross as a group: weak-side fullback connects to the back line and center backs stay central",
       "Win the second ball or clear it after the block",
       "Intercept a long ball at its highest point"
+     ]
+    },
+    {
+     "id": "u14-b1-shooting-intro",
+     "age": "u14",
+     "block": "B1",
+     "area": "Shooting",
+     "level": "intro",
+     "tracks": [
+      "rec",
+      "comp"
+     ],
+     "bullets": [
+      "Strike the ball cleanly with the inside foot and the laces",
+      "Shoot with either foot, not only the strong one",
+      "Keep the shot low and on target"
+     ]
+    },
+    {
+     "id": "u14-b1-shooting-dev-comp",
+     "age": "u14",
+     "block": "B1",
+     "area": "Shooting",
+     "level": "dev",
+     "tracks": [
+      "comp"
+     ],
+     "bullets": [
+      "Shoot off a first touch that sets up the strike",
+      "Strike a moving ball, including volleys and half-volleys",
+      "Get the shot away quickly when a defender closes"
+     ]
+    },
+    {
+     "id": "u14-b1-shooting-app-comp",
+     "age": "u14",
+     "block": "B1",
+     "area": "Shooting",
+     "level": "app",
+     "tracks": [
+      "comp"
+     ],
+     "bullets": [
+      "Strike with power and control from distance when the space opens",
+      "Shoot through a defender closing the angle without slowing down to set up"
      ]
     }
    ],
@@ -10334,8 +10420,7 @@
     "B1",
     "B2",
     "B3",
-    "B4",
-    "B5"
+    "B4"
    ],
    "u14": [
     "B1",
@@ -10608,5 +10693,5 @@
  "credit": {
   "author": "Coach Justin Whitaker"
  },
- "updated": "Nov 19, 2026"
+ "updated": "Dec 29, 2026"
 }

@@ -7,7 +7,7 @@ rec:
   u14: [B1, B2, B3, B4, B5]
 comp:
   u10: [B1, B2, B3]     # B4 does not start before U11
-  u12: [B1, B2, B3, B4, B5]
+  u12: [B1, B2, B3, B4]    # B5 starts at U13
   u14: [B1, B2, B3, B4, B5]
 levels:
   rec: [intro]
