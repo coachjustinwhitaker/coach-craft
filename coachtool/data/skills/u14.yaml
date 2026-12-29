@@ -256,7 +256,6 @@ skills:
   - rec
   - comp
   bullets:
-  - Use inside foot or simple laces technique to finish
   - Complete uncontested headers or rebounds
   - Execute basic cutbacks or square passes
 - id: u14-b5-composure-ownership-intro
@@ -281,8 +280,7 @@ skills:
   bullets:
   - 'Scan twice before every reception: once for pressure, once for the next pass or run'
   - Body shape oriented to see the largest number of options before receiving, not just the nearest one
-  - Recognize the difference between time to take a touch and a forced one-touch situation before the
-    ball gets there
+  - Recognize the difference between time to take a touch and a forced one-touch situation before the ball gets there
 - id: u14-b1-perception-preparation-app-comp
   age: u14
   block: B1
@@ -292,8 +290,7 @@ skills:
   - comp
   bullets:
   - Scan and prepare while a defender is actively closing, not against a static picture
-  - Recognize disguised pressure, a defender showing late or from a blind angle, and adjust body shape
-    in the moment it appears
+  - Recognize disguised pressure, a defender showing late or from a blind angle, and adjust body shape in the moment it appears
 - id: u14-b1-controlling-dev-comp
   age: u14
   block: B1
@@ -313,8 +310,7 @@ skills:
   tracks:
   - comp
   bullets:
-  - Make the first-touch decision in real time against a defender who is committed and moving at speed,
-    not jogging into a passive challenge
+  - Make the first-touch decision in real time against a defender who is committed and moving at speed, not jogging into a passive challenge
   - Recover from a heavy or imperfect touch without panicking or losing the ball
 - id: u14-b1-protecting-dev-comp
   age: u14
@@ -378,8 +374,7 @@ skills:
   - comp
   bullets:
   - Execute the 1v1 move against a defender who has scouted the tendency and is set to stop it
-  - Read when to abandon the dribble and recycle possession when the picture has closed, without forcing
-    it
+  - Read when to abandon the dribble and recycle possession when the picture has closed, without forcing it
 - id: u14-b1-passing-dev-comp
   age: u14
   block: B1
@@ -399,8 +394,7 @@ skills:
   tracks:
   - comp
   bullets:
-  - Execute the disguised or first-time pass against a defender actively trying to read body shape and
-    intercept
+  - Execute the disguised or first-time pass against a defender actively trying to read body shape and intercept
   - Find the secure release under pressure even when the first option is taken away
 - id: u14-b1-decision-making-dev-comp
   age: u14
@@ -421,8 +415,7 @@ skills:
   tracks:
   - comp
   bullets:
-  - Make a correct, fast decision when the picture changes after the first scan, the defender arrives
-    sooner than expected, a lane closes late
+  - Make a correct, fast decision when the picture changes after the first scan, the defender arrives sooner than expected, a lane closes late
   - Adjust under pressure without hesitation or panic, trusting the preparation already done
 - id: u14-b2-perception-preparation-intro-comp
   age: u14
@@ -454,14 +447,10 @@ skills:
   tracks:
   - comp
   bullets:
-  - 'CBs + Defensive Mid: Recognize when the back line is under press and identify the Defensive Mid as
-    the first release; read when the press is broken and the CB can drive forward.'
-  - 'CBs + Fullbacks/Wing Backs + Defensive Mid: Scan to identify which wide player has pushed forward
-    and which has held, and adjust position to maintain coverage and options behind the ball.'
-  - 'Fullbacks/Wing Backs + Attacking Mids + Wingers: Recognize when the Winger has drawn the defender
-    inside and the overlap space has opened on the outside.'
-  - 'Attacking Mids + Wingers + Strikers: Identify the third-man run before the combination starts, not
-    after the first pass is made.'
+  - 'CBs + Defensive Mid: Recognize when the back line is under press and identify the Defensive Mid as the first release; read when the press is broken and the CB can drive forward.'
+  - 'CBs + Fullbacks/Wing Backs + Defensive Mid: Scan to identify which wide player has pushed forward and which has held, and adjust position to maintain coverage and options behind the ball.'
+  - 'Fullbacks/Wing Backs + Attacking Mids + Wingers: Recognize when the Winger has drawn the defender inside and the overlap space has opened on the outside.'
+  - 'Attacking Mids + Wingers + Strikers: Identify the third-man run before the combination starts, not after the first pass is made.'
 - id: u14-b2-supporting-dev-comp
   age: u14
   block: B2
@@ -470,8 +459,7 @@ skills:
   tracks:
   - comp
   bullets:
-  - Provide support at the correct angle, distance, and timing for the specific pressure the ball carrier
-    faces
+  - Provide support at the correct angle, distance, and timing for the specific pressure the ball carrier faces
   - Move to open space rather than toward the ball when the ball carrier has time
   - Drop short or push in behind based on what the ball carrier needs, not what is most comfortable
 - id: u14-b2-supporting-app-comp
@@ -482,16 +470,10 @@ skills:
   tracks:
   - comp
   bullets:
-  - 'CBs + Defensive Mid: The Defensive Mid drops into the space between the CBs under the press; the
-    CBs split wide to create the triangle and force the press to commit to one side.'
-  - 'CBs + Fullbacks/Wing Backs + Defensive Mid: When the CB has the ball, the Fullback/Wing Back provides
-    the wide outlet and the Defensive Mid provides the central option; the CB reads which channel is open.'
-  - 'Fullbacks/Wing Backs + Attacking Mids + Wingers: The Attacking Mid supports the wide combination
-    by checking in to create a third option, keeping the combination alive if the first two options are
-    taken away.'
-  - 'Attacking Mids + Wingers + Strikers: The Striker drops short to pull the defender and create space
-    for the Attacking Mid or Winger to run in behind; the supporting movement creates the advantage, not
-    the pass.'
+  - 'CBs + Defensive Mid: The Defensive Mid drops into the space between the CBs under the press; the CBs split wide to create the triangle and force the press to commit to one side.'
+  - 'CBs + Fullbacks/Wing Backs + Defensive Mid: When the CB has the ball, the Fullback/Wing Back provides the wide outlet and the Defensive Mid provides the central option; the CB reads which channel is open.'
+  - 'Fullbacks/Wing Backs + Attacking Mids + Wingers: The Attacking Mid supports the wide combination by checking in to create a third option, keeping the combination alive if the first two options are taken away.'
+  - 'Attacking Mids + Wingers + Strikers: The Striker drops short to pull the defender and create space for the Attacking Mid or Winger to run in behind; the supporting movement creates the advantage, not the pass.'
 - id: u14-b2-technique-for-combination-play-dev-comp
   age: u14
   block: B2
@@ -511,15 +493,10 @@ skills:
   tracks:
   - comp
   bullets:
-  - 'CBs + Defensive Mid: Execute the short combination under high press with one or two touches; technique
-    must be clean enough that the press cannot recover between passes.'
-  - 'CBs + Fullbacks/Wing Backs + Defensive Mid: The Fullback/Wing Back receives and plays back into the
-    Defensive Mid with a first-time pass, then continues the run; quick enough that the defender cannot
-    track both ball and run simultaneously.'
-  - 'Fullbacks/Wing Backs + Attacking Mids + Wingers: Execute the overlap or underlap combination at pace;
-    both players'' first touches must set up forward momentum, not slow the combination down.'
-  - 'Attacking Mids + Wingers + Strikers: Execute the third-man combination cleanly under defensive pressure;
-    the lay-off is weighted to the arriving player''s run, not to where they are standing.'
+  - 'CBs + Defensive Mid: Execute the short combination under high press with one or two touches; technique must be clean enough that the press cannot recover between passes.'
+  - 'CBs + Fullbacks/Wing Backs + Defensive Mid: The Fullback/Wing Back receives and plays back into the Defensive Mid with a first-time pass, then continues the run; quick enough that the defender cannot track both ball and run simultaneously.'
+  - 'Fullbacks/Wing Backs + Attacking Mids + Wingers: Execute the overlap or underlap combination at pace; both players'' first touches must set up forward momentum, not slow the combination down.'
+  - 'Attacking Mids + Wingers + Strikers: Execute the third-man combination cleanly under defensive pressure; the lay-off is weighted to the arriving player''s run, not to where they are standing.'
 - id: u14-b2-passing-movement-intro-comp
   age: u14
   block: B2
@@ -550,15 +527,10 @@ skills:
   tracks:
   - comp
   bullets:
-  - 'CBs + Defensive Mid: After playing into the Defensive Mid, the CB moves to continue the build-up
-    as a forward option or covers the space vacated if the Def Mid turns and drives.'
-  - 'CBs + Fullbacks/Wing Backs + Defensive Mid: After the Fullback/Wing Back passes into the Defensive
-    Mid, they continue the run forward; the movement after the pass is the combination, not the pass itself.'
-  - 'Fullbacks/Wing Backs + Attacking Mids + Wingers: After the overlap run, the Fullback/Wing Back continues
-    toward the endline or cuts inside; the Winger or AM plays the ball in front of the run, not into the
-    feet.'
-  - 'Attacking Mids + Wingers + Strikers: After the Striker lays off, they immediately move to a new position
-    to become the third-man option; the movement after the lay-off creates the next chance.'
+  - 'CBs + Defensive Mid: After playing into the Defensive Mid, the CB moves to continue the build-up as a forward option or covers the space vacated if the Def Mid turns and drives.'
+  - 'CBs + Fullbacks/Wing Backs + Defensive Mid: After the Fullback/Wing Back passes into the Defensive Mid, they continue the run forward; the movement after the pass is the combination, not the pass itself.'
+  - 'Fullbacks/Wing Backs + Attacking Mids + Wingers: After the overlap run, the Fullback/Wing Back continues toward the endline or cuts inside; the Winger or AM plays the ball in front of the run, not into the feet.'
+  - 'Attacking Mids + Wingers + Strikers: After the Striker lays off, they immediately move to a new position to become the third-man option; the movement after the lay-off creates the next chance.'
 - id: u14-b2-decision-making-dev-comp
   age: u14
   block: B2
@@ -578,17 +550,10 @@ skills:
   tracks:
   - comp
   bullets:
-  - 'CBs + Defensive Mid: Decide whether to play through the Defensive Mid or carry forward as a CB penetration
-    based on where the press has committed; if the press commits to the Def Mid, the CB drives into the
-    vacated space.'
-  - 'CBs + Fullbacks/Wing Backs + Defensive Mid: The Fullback/Wing Back decides whether to combine short
-    with the CB or play long into the Attacking Mid based on whether the Defensive Mid is marked; the
-    decision is made before receiving, not after.'
-  - 'Fullbacks/Wing Backs + Attacking Mids + Wingers: Decide whether the overlap or underlap is on based
-    on which defender is positioned higher; the decision is made off the ball, not while carrying it.'
-  - 'Attacking Mids + Wingers + Strikers: Decide whether to play the third-man combination or play forward
-    directly based on how the defenders have positioned relative to the run; if the run is tracked, play
-    forward, if the run is free, play the third-man.'
+  - 'CBs + Defensive Mid: Decide whether to play through the Defensive Mid or carry forward as a CB penetration based on where the press has committed; if the press commits to the Def Mid, the CB drives into the vacated space.'
+  - 'CBs + Fullbacks/Wing Backs + Defensive Mid: The Fullback/Wing Back decides whether to combine short with the CB or play long into the Attacking Mid based on whether the Defensive Mid is marked; the decision is made before receiving, not after.'
+  - 'Fullbacks/Wing Backs + Attacking Mids + Wingers: Decide whether the overlap or underlap is on based on which defender is positioned higher; the decision is made off the ball, not while carrying it.'
+  - 'Attacking Mids + Wingers + Strikers: Decide whether to play the third-man combination or play forward directly based on how the defenders have positioned relative to the run; if the run is tracked, play forward, if the run is free, play the third-man.'
 - id: u14-b3-perception-preparation-dev-comp
   age: u14
   block: B3
@@ -608,14 +573,10 @@ skills:
   tracks:
   - comp
   bullets:
-  - 'Strikers + Attacking Mids: Recognize the pressing trigger, a heavy touch, a backward pass, a pass
-    into a closed body shape, and initiate the press instantly.'
-  - 'Wingers + Fullbacks/Wing Backs: Scan to see both the ball and the switch option before showing the
-    opponent inside.'
-  - 'Attacking Mids + Defensive Mid: Recognize when the press has been beaten centrally and the passing
-    lane must be screened immediately.'
-  - 'Center Backs + Defensive Mid: Read the line height relative to the ball and recognize when to step
-    and when to hold.'
+  - 'Strikers + Attacking Mids: Recognize the pressing trigger, a heavy touch, a backward pass, a pass into a closed body shape, and initiate the press instantly.'
+  - 'Wingers + Fullbacks/Wing Backs: Scan to see both the ball and the switch option before showing the opponent inside.'
+  - 'Attacking Mids + Defensive Mid: Recognize when the press has been beaten centrally and the passing lane must be screened immediately.'
+  - 'Center Backs + Defensive Mid: Read the line height relative to the ball and recognize when to step and when to hold.'
 - id: u14-b3-covering-dev-comp
   age: u14
   block: B3
@@ -637,14 +598,10 @@ skills:
   tracks:
   - comp
   bullets:
-  - 'Strikers + Attacking Mids: The second Striker or AM covers the passing lane the first press has shown
-    the opponent away from, closing the release before it happens.'
-  - 'Wingers + Fullbacks/Wing Backs: The Fullback/Wing Back covers in behind the Winger''s press, ready
-    for the ball played in behind or square.'
-  - 'Attacking Mids + Defensive Mid: The Defensive Mid covers centrally while the AM presses, staying
-    connected enough to prevent the central lane opening.'
-  - 'Center Backs + Defensive Mid: The covering CB reads the stepping CB''s press and adjusts the line
-    so no gap opens in behind.'
+  - 'Strikers + Attacking Mids: The second Striker or AM covers the passing lane the first press has shown the opponent away from, closing the release before it happens.'
+  - 'Wingers + Fullbacks/Wing Backs: The Fullback/Wing Back covers in behind the Winger''s press, ready for the ball played in behind or square.'
+  - 'Attacking Mids + Defensive Mid: The Defensive Mid covers centrally while the AM presses, staying connected enough to prevent the central lane opening.'
+  - 'Center Backs + Defensive Mid: The covering CB reads the stepping CB''s press and adjusts the line so no gap opens in behind.'
   - Switch from zonal to player marking when it is needed
 - id: u14-b3-shape-line-management-dev-comp
   age: u14
@@ -665,14 +622,10 @@ skills:
   tracks:
   - comp
   bullets:
-  - 'Strikers + Attacking Mids: Set the height of the press and manage the distance to the midfield line
-    so the block doesn''t get split.'
-  - 'Wingers + Fullbacks/Wing Backs: Maintain width discipline so the team stays compact centrally without
-    conceding the flank entirely.'
-  - 'Attacking Mids + Defensive Mid: Manage the distance between the midfield and defensive lines, the
-    space most likely to be exploited by combination play.'
-  - 'Center Backs + Defensive Mid: Control the height of the back line, manage the offside trigger, and
-    stay connected to the Defensive Mid above.'
+  - 'Strikers + Attacking Mids: Set the height of the press and manage the distance to the midfield line so the block doesn''t get split.'
+  - 'Wingers + Fullbacks/Wing Backs: Maintain width discipline so the team stays compact centrally without conceding the flank entirely.'
+  - 'Attacking Mids + Defensive Mid: Manage the distance between the midfield and defensive lines, the space most likely to be exploited by combination play.'
+  - 'Center Backs + Defensive Mid: Control the height of the back line, manage the offside trigger, and stay connected to the Defensive Mid above.'
 - id: u14-b3-defensive-decision-making-dev-comp
   age: u14
   block: B3
@@ -684,6 +637,7 @@ skills:
   - Decide when to step, delay, or recover based on the picture in front
   - Shift as a unit toward the ball rather than making an individual decision
   - Deny penetration and force play into less dangerous areas
+  - Deny the cross into space or to a player
 - id: u14-b3-defensive-decision-making-app-comp
   age: u14
   block: B3
@@ -692,14 +646,10 @@ skills:
   tracks:
   - comp
   bullets:
-  - 'Strikers + Attacking Mids: Decide whether to press the ball or screen the pass based on whether the
-    press can arrive before the ball is released.'
-  - 'Wingers + Fullbacks/Wing Backs: Decide whether to show inside or outside based on team shape and
-    where cover is positioned.'
-  - 'Attacking Mids + Defensive Mid: Decide whether to jump the passing lane or hold position based on
-    the risk of being played through.'
-  - 'Center Backs + Defensive Mid: Decide whether to step and engage or hold the line, understanding that
-    stepping wrong breaks the entire defensive structure.'
+  - 'Strikers + Attacking Mids: Decide whether to press the ball or screen the pass based on whether the press can arrive before the ball is released.'
+  - 'Wingers + Fullbacks/Wing Backs: Decide whether to show inside or outside based on team shape and where cover is positioned.'
+  - 'Attacking Mids + Defensive Mid: Decide whether to jump the passing lane or hold position based on the risk of being played through.'
+  - 'Center Backs + Defensive Mid: Decide whether to step and engage or hold the line, understanding that stepping wrong breaks the entire defensive structure.'
 - id: u14-b4-perception-awareness-dev-comp
   age: u14
   block: B4
@@ -708,10 +658,9 @@ skills:
   tracks:
   - comp
   bullets:
-  - Understand the difference between playing fast and recovering shape, and recognize which the moment
-    demands
-  - Choose action instead of freezing when the picture is unclear
-  - Recognize that hesitation itself creates a disadvantage
+  - Identify numbers-up or numbers-down situations in the transition moment
+  - Recognize when space is available to attack immediately
+  - Begin anticipating transition moments before they fully occur
 - id: u14-b4-perception-awareness-app-comp
   age: u14
   block: B4
@@ -720,14 +669,10 @@ skills:
   tracks:
   - comp
   bullets:
-  - 'Att → Def: Counter-Press Trigger: Recognize instantly whether the team is positioned to win the ball
-    back within the first few seconds.'
-  - 'Att → Def: Recovery: Recognize when the counter-press is not on and sprint into recovery shape without
-    waiting to be told.'
-  - 'Def → Att: First Action Forward: Recognize the moment of the regain and identify the forward option
-    before the first touch.'
-  - 'Def → Att: Support the Counter: Recognize space opening in behind the defense the instant possession
-    changes, not a second later.'
+  - 'Att → Def: Counter-Press Trigger: Recognize instantly whether the team is positioned to win the ball back within the first few seconds.'
+  - 'Att → Def: Recovery: Recognize when the counter-press is not on and sprint into recovery shape without waiting to be told.'
+  - 'Def → Att: First Action Forward: Recognize the moment of the regain and identify the forward option before the first touch.'
+  - 'Def → Att: Support the Counter: Recognize space opening in behind the defense the instant possession changes, not a second later.'
 - id: u14-b4-reaction-speed-dev-comp
   age: u14
   block: B4
@@ -736,9 +681,9 @@ skills:
   tracks:
   - comp
   bullets:
-  - Identify numbers-up or numbers-down situations in the transition moment
-  - Recognize when space is available to attack immediately
-  - Begin anticipating transition moments before they fully occur
+  - Understand the difference between playing fast and recovering shape, and recognize which the moment demands
+  - Choose action instead of freezing when the picture is unclear
+  - Recognize that hesitation itself creates a disadvantage
 - id: u14-b4-reaction-speed-app-comp
   age: u14
   block: B4
@@ -747,12 +692,9 @@ skills:
   tracks:
   - comp
   bullets:
-  - 'Att → Def: Counter-Press Trigger: Sprint to close the ball within the first two to three seconds,
-    cutting off the easiest release.'
-  - 'Att → Def: Recovery: Sprint into a compact shape that protects the most dangerous space, prioritizing
-    position over the ball.'
-  - 'Def → Att: First Action Forward: Play the first pass or touch forward at maximum tempo the instant
-    the ball is won.'
+  - 'Att → Def: Counter-Press Trigger: Sprint to close the ball within the first two to three seconds, cutting off the easiest release.'
+  - 'Att → Def: Recovery: Sprint into a compact shape that protects the most dangerous space, prioritizing position over the ball.'
+  - 'Def → Att: First Action Forward: Play the first pass or touch forward at maximum tempo the instant the ball is won.'
   - 'Def → Att: Support the Counter: Sprint beyond the ball into space before the defense can reorganize.'
 - id: u14-b4-decision-making-dev-comp
   age: u14
@@ -773,14 +715,10 @@ skills:
   tracks:
   - comp
   bullets:
-  - 'Att → Def: Counter-Press Trigger: Decide whether to commit to the press or drop into shape based
-    on numbers around the ball, not habit.'
-  - 'Att → Def: Recovery: Decide the priority order of what to protect first, central danger, then the
-    ball.'
-  - 'Def → Att: First Action Forward: Decide between playing forward immediately or securing possession
-    based on what the picture actually shows, not what is comfortable.'
-  - 'Def → Att: Support the Counter: Decide whether to join the counter or hold position to protect against
-    a second loss of possession.'
+  - 'Att → Def: Counter-Press Trigger: Decide whether to commit to the press or drop into shape based on numbers around the ball, not habit.'
+  - 'Att → Def: Recovery: Decide the priority order of what to protect first, central danger, then the ball.'
+  - 'Def → Att: First Action Forward: Decide between playing forward immediately or securing possession based on what the picture actually shows, not what is comfortable.'
+  - 'Def → Att: Support the Counter: Decide whether to join the counter or hold position to protect against a second loss of possession.'
 - id: u14-b5-recognizing-the-moment-dev-comp
   age: u14
   block: B5
@@ -800,14 +738,10 @@ skills:
   tracks:
   - comp
   bullets:
-  - 'Strikers + Wingers: The Finish: Recognize the exact moment a shooting window opens under closing
-    pressure, often less than a second.'
-  - 'Attacking Mids + Wingers: The Final Pass: Recognize when a teammate has separated and the passing
-    lane is live before the defender recovers.'
-  - 'Fullbacks/Wing Backs + Attacking Mids: Delivery from Wide: Recognize the right moment to deliver,
-    early before the box is set, or late for a cutback once runners arrive.'
-  - 'All Positions: Numbers in the Box / Game State: Recognize when the moment calls for numbers forward
-    and when it calls for restraint based on the score and time remaining.'
+  - 'Strikers + Wingers: The Finish: Recognize the exact moment a shooting window opens under closing pressure, often less than a second.'
+  - 'Attacking Mids + Wingers: The Final Pass: Recognize when a teammate has separated and the passing lane is live before the defender recovers.'
+  - 'Fullbacks/Wing Backs + Attacking Mids: Delivery from Wide: Recognize the right moment to deliver, early before the box is set, or late for a cutback once runners arrive.'
+  - 'All Positions: Numbers in the Box / Game State: Recognize when the moment calls for numbers forward and when it calls for restraint based on the score and time remaining.'
 - id: u14-b5-preparation-body-shape-intro-comp
   age: u14
   block: B5
@@ -838,14 +772,10 @@ skills:
   tracks:
   - comp
   bullets:
-  - 'Strikers + Wingers: The Finish: Prepare the body to strike while still moving at speed, with a defender
-    or goalkeeper closing the angle.'
-  - 'Attacking Mids + Wingers: The Final Pass: Prepare the body to disguise the final pass so the defender
-    cannot read through ball versus cutback.'
-  - 'Fullbacks/Wing Backs + Attacking Mids: Delivery from Wide: Prepare body shape to strike a moving
-    ball at pace without breaking stride, keeping the delivery options open until the last moment.'
-  - 'All Positions: Numbers in the Box / Game State: Prepare mentally for the moment before it arrives,
-    know your job in the box before the ball is delivered.'
+  - 'Strikers + Wingers: The Finish: Prepare the body to strike while still moving at speed, with a defender or goalkeeper closing the angle.'
+  - 'Attacking Mids + Wingers: The Final Pass: Prepare the body to disguise the final pass so the defender cannot read through ball versus cutback.'
+  - 'Fullbacks/Wing Backs + Attacking Mids: Delivery from Wide: Prepare body shape to strike a moving ball at pace without breaking stride, keeping the delivery options open until the last moment.'
+  - 'All Positions: Numbers in the Box / Game State: Prepare mentally for the moment before it arrives, know your job in the box before the ball is delivered.'
 - id: u14-b5-executing-final-actions-dev-comp
   age: u14
   block: B5
@@ -865,14 +795,10 @@ skills:
   tracks:
   - comp
   bullets:
-  - 'Strikers + Wingers: The Finish: Finish through contact and tight windows with limited touches, taking
-    on the defender 1v1 to create or score when the picture calls for it.'
-  - 'Attacking Mids + Wingers: The Final Pass: Execute the through ball or combination pass that breaks
-    the last line under high pressure.'
-  - 'Fullbacks/Wing Backs + Attacking Mids: Delivery from Wide: Deliver a cross or cutback with the weight
-    and pace to reach a moving target, not just the space.'
-  - 'All Positions: Numbers in the Box / Game State: Arrive in the correct zone in the box to convert
-    a delivery, or manage the ball late to protect the result.'
+  - 'Strikers + Wingers: The Finish: Finish through contact and tight windows with limited touches, taking on the defender 1v1 to create or score when the picture calls for it.'
+  - 'Attacking Mids + Wingers: The Final Pass: Execute the through ball or combination pass that breaks the last line under high pressure.'
+  - 'Fullbacks/Wing Backs + Attacking Mids: Delivery from Wide: Deliver a cross or cutback with the weight and pace to reach a moving target, not just the space.'
+  - 'All Positions: Numbers in the Box / Game State: Arrive in the correct zone in the box to convert a delivery, or manage the ball late to protect the result.'
 - id: u14-b5-composure-ownership-dev-comp
   age: u14
   block: B5
@@ -892,17 +818,10 @@ skills:
   tracks:
   - comp
   bullets:
-  - 'Strikers + Wingers: The Finish: Build the habit of refocusing immediately after a missed chance,
-    through repetition.'
-  - 'Attacking Mids + Wingers: The Final Pass: Take ownership of the risk in playing the final ball, reinforced
-    by how it is coached: praise the attempted through ball that gets intercepted as much as the one that
-    connects, so the decision to try stays the same regardless of outcome.'
-  - 'Fullbacks/Wing Backs + Attacking Mids: Delivery from Wide: Build the delivery decision through repetition
-    under time pressure until picking the right ball, cross or cutback, becomes the default rather than
-    a choice made under stress.'
-  - 'All Positions: Numbers in the Box / Game State: Give players a specific job and communication trigger
-    for the moment, who calls the game state, what gets said when protecting a lead versus chasing a goal,
-    so the response is a rehearsed habit, not a personality trait some players have and others don''t.'
+  - 'Strikers + Wingers: The Finish: Build the habit of refocusing immediately after a missed chance, through repetition.'
+  - 'Attacking Mids + Wingers: The Final Pass: Take ownership of the risk in playing the final ball, reinforced by how it is coached: praise the attempted through ball that gets intercepted as much as the one that connects, so the decision to try stays the same regardless of outcome.'
+  - 'Fullbacks/Wing Backs + Attacking Mids: Delivery from Wide: Build the delivery decision through repetition under time pressure until picking the right ball, cross or cutback, becomes the default rather than a choice made under stress.'
+  - 'All Positions: Numbers in the Box / Game State: Give players a specific job and communication trigger for the moment, who calls the game state, what gets said when protecting a lead versus chasing a goal, so the response is a rehearsed habit, not a personality trait some players have and others don''t.'
 - id: u14-b3-denying-the-finish-intro
   age: u14
   block: B3
@@ -925,7 +844,6 @@ skills:
   tracks:
   - comp
   bullets:
-  - Deny the cross into space or to a player
   - Stop the opponent from passing or running to receive behind the defensive line
 - id: u14-b3-denying-the-finish-app-comp
   age: u14
@@ -939,3 +857,36 @@ skills:
   - 'Defend the cross as a group: weak-side fullback connects to the back line and center backs stay central'
   - Win the second ball or clear it after the block
   - Intercept a long ball at its highest point
+- id: u14-b1-shooting-intro
+  age: u14
+  block: B1
+  area: Shooting
+  level: intro
+  tracks:
+  - rec
+  - comp
+  bullets:
+  - Strike the ball cleanly with the inside foot and the laces
+  - Shoot with either foot, not only the strong one
+  - Keep the shot low and on target
+- id: u14-b1-shooting-dev-comp
+  age: u14
+  block: B1
+  area: Shooting
+  level: dev
+  tracks:
+  - comp
+  bullets:
+  - Shoot off a first touch that sets up the strike
+  - Strike a moving ball, including volleys and half-volleys
+  - Get the shot away quickly when a defender closes
+- id: u14-b1-shooting-app-comp
+  age: u14
+  block: B1
+  area: Shooting
+  level: app
+  tracks:
+  - comp
+  bullets:
+  - Strike with power and control from distance when the space opens
+  - Shoot through a defender closing the angle without slowing down to set up

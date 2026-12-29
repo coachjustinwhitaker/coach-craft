@@ -135,6 +135,44 @@ skills:
   - Recognize at once that possession has changed
   - Accelerate toward the ball or space
   - Keep the intensity through repeated turnovers
+- id: u12-b1-driving-intro
+  age: u12
+  block: B1
+  area: Driving
+  level: intro
+  tracks:
+  - rec
+  bullets:
+  - Drive into open space at speed
+  - Accelerate past a defender after a change of direction
+- id: u12-b1-decision-making-intro
+  age: u12
+  block: B1
+  area: Decision-Making
+  level: intro
+  tracks:
+  - rec
+  bullets:
+  - Choose between taking on a defender and passing
+- id: u12-b2-passing-movement-intro
+  age: u12
+  block: B2
+  area: Passing & Movement
+  level: intro
+  tracks:
+  - rec
+  bullets:
+  - Get in front of goal when the ball is wide
+  - From a wide spot, pass along the ground to a teammate in front of goal
+- id: u12-b3-defensive-decision-making-intro
+  age: u12
+  block: B3
+  area: Defensive Decision-Making
+  level: intro
+  tracks:
+  - rec
+  bullets:
+  - Close down the wide player before the cross comes
 - id: u12-b1-perception-preparation-intro-comp
   age: u12
   block: B1
@@ -168,6 +206,98 @@ skills:
   - Scan early and often, even under active pressure
   - Adjust position before receiving to create time and space
   - 'Consistently recognize tempo: one-touch, two-touch, or carry'
+- id: u12-b1-controlling-intro-comp
+  age: u12
+  block: B1
+  area: Controlling
+  level: intro
+  tracks:
+  - comp
+  bullets:
+  - Use small, controlled touches to settle the ball
+  - Receive the ball with intent to control first
+  - Take the first touch into space, away from the nearest defender
+- id: u12-b1-controlling-dev-comp
+  age: u12
+  block: B1
+  area: Controlling
+  level: dev
+  tracks:
+  - comp
+  bullets:
+  - Use first touch to move the ball away from pressure
+  - Adjust footwork to receive with inside or outside foot as needed
+  - Receive on the bounce or from the air with a soft first touch
+- id: u12-b1-controlling-app-comp
+  age: u12
+  block: B1
+  area: Controlling
+  level: app
+  tracks:
+  - comp
+  bullets:
+  - First touch consistently creates a new angle or breaks pressure
+  - Control a long ball out of the air and set up to play forward
+  - Know the next play before the ball arrives, and use the touch to start it
+- id: u12-b1-protecting-intro-comp
+  age: u12
+  block: B1
+  area: Protecting
+  level: intro
+  tracks:
+  - comp
+  bullets:
+  - Begin using body position to protect the ball when pressured
+  - Use your body and far foot to keep the ball out of reach
+- id: u12-b1-protecting-dev-comp
+  age: u12
+  block: B1
+  area: Protecting
+  level: dev
+  tracks:
+  - comp
+  bullets:
+  - Protect the ball using body shape when pressure arrives
+  - Hold the defender off with your body until a pass opens
+- id: u12-b1-protecting-app-comp
+  age: u12
+  block: B1
+  area: Protecting
+  level: app
+  tracks:
+  - comp
+  bullets:
+  - Shield the ball effectively under pressure
+  - Shield, then turn out of pressure or release the ball at the right moment
+- id: u12-b1-driving-intro-comp
+  age: u12
+  block: B1
+  area: Driving
+  level: intro
+  tracks:
+  - comp
+  bullets:
+  - Run into open space at speed with your head up
+- id: u12-b1-driving-dev-comp
+  age: u12
+  block: B1
+  area: Driving
+  level: dev
+  tracks:
+  - comp
+  bullets:
+  - Take bigger touches in open space and smaller ones as defenders get close
+  - Drive into the space a defender leaves
+- id: u12-b1-driving-app-comp
+  age: u12
+  block: B1
+  area: Driving
+  level: app
+  tracks:
+  - comp
+  bullets:
+  - Drive at top speed and still see the next pass or shot
+  - Slow down or pass when the space closes
 - id: u12-b1-dribbling-intro-comp
   age: u12
   block: B1
@@ -176,9 +306,7 @@ skills:
   tracks:
   - comp
   bullets:
-  - Use small, controlled touches to settle the ball
   - Show basic coordination when changing direction
-  - Begin using body position to protect the ball when pressured
   - Use simple body movements to suggest one action and take another
   - Show balance and coordination when shifting weight or changing direction
   - Begin recognizing when a defender is close enough to manipulate
@@ -190,9 +318,6 @@ skills:
   tracks:
   - comp
   bullets:
-  - Use first touch to move the ball away from pressure
-  - Adjust footwork to receive with inside or outside foot as needed
-  - Protect the ball using body shape when pressure arrives
   - Use body feints to commit or delay a defender before first touch
   - Coordinate feint and first touch to move into space
   - Maintain balance and control while changing direction under light pressure
@@ -204,12 +329,40 @@ skills:
   tracks:
   - comp
   bullets:
-  - First touch consistently creates a new angle or breaks pressure
   - Maintain balance and coordination while changing direction at speed
-  - Shield the ball effectively under pressure
-  - Choose between feint, first touch, or immediate pass based on defender position
   - Use body movement to create space to play forward or escape pressure
   - Execute feints at game speed while scanning for next action
+- id: u12-b1-passing-intro-comp
+  age: u12
+  block: B1
+  area: Passing
+  level: intro
+  tracks:
+  - comp
+  bullets:
+  - Complete short passes with correct surface
+  - Attempt to pass to open teammates rather than defaulting forward
+- id: u12-b1-passing-dev-comp
+  age: u12
+  block: B1
+  area: Passing
+  level: dev
+  tracks:
+  - comp
+  bullets:
+  - Play the pass so your teammate can take it in stride
+  - Pick a teammate with room to play, not one in a crowd
+- id: u12-b1-passing-app-comp
+  age: u12
+  block: B1
+  area: Passing
+  level: app
+  tracks:
+  - comp
+  bullets:
+  - Pick the pass and play it on time, even under pressure
+  - Play a long pass in the air to a teammate in space
+  - Play first time when the picture demands it and the pass can be accurate
 - id: u12-b1-shooting-intro-comp
   age: u12
   block: B1
@@ -229,8 +382,8 @@ skills:
   tracks:
   - comp
   bullets:
-  - Read the goalkeeper's position and select a target before the shot
-  - Aim for the far side when shooting from an angle and the goalkeeper protects the near post
+  - Check the keeper, then pick your spot
+  - Shoot across the goalkeeper when you're at an angle
   - Shoot after a dribble or a pass, not only from a set ball
 - id: u12-b1-shooting-app-comp
   age: u12
@@ -240,7 +393,7 @@ skills:
   tracks:
   - comp
   bullets:
-  - Finish in one touch when closely marked
+  - Shoot first time with a defender tight on you
   - Keep clean technique and target selection with a defender closing
   - Pick the shot over the extra touch when the window is short
 - id: u12-b1-decision-making-intro-comp
@@ -253,7 +406,6 @@ skills:
   bullets:
   - Recognize when a forward option exists
   - Begin to understand that keeping possession is sometimes the best choice
-  - Decisions are slow but intentional
 - id: u12-b1-decision-making-dev-comp
   age: u12
   block: B1
@@ -273,6 +425,7 @@ skills:
   tracks:
   - comp
   bullets:
+  - Choose between feint, first touch, or immediate pass based on defender position
   - Play forward or line-breaking passes when available
   - Use appropriate passing surface and weight instinctively
   - Receive the ball to immediately connect play
@@ -309,6 +462,39 @@ skills:
   - Scan early to recognize overloads and defensive imbalance
   - Position proactively to create passing triangles
   - 'Read teammate cues: movement, body shape, eye line'
+- id: u12-b2-supporting-intro-comp
+  age: u12
+  block: B2
+  area: Supporting
+  level: intro
+  tracks:
+  - comp
+  bullets:
+  - Offer a clear passing option when a teammate has the ball
+  - 'Begin understanding basic spacing: not standing directly behind defenders'
+  - Move away from a defender near goal to get free for a pass
+- id: u12-b2-supporting-dev-comp
+  age: u12
+  block: B2
+  area: Supporting
+  level: dev
+  tracks:
+  - comp
+  bullets:
+  - Maintain spacing to create passing lanes and angles
+  - Support play at appropriate distances to keep possession alive
+  - Lose your marker with a quick change of pace before the pass comes
+- id: u12-b2-supporting-app-comp
+  age: u12
+  block: B2
+  area: Supporting
+  level: app
+  tracks:
+  - comp
+  bullets:
+  - Move early to be the third player in a combination
+  - Trade places with a teammate to get free
+  - Slip out of the defender's view, then run in behind when the passer looks up
 - id: u12-b2-technique-for-combination-play-intro-comp
   age: u12
   block: B2
@@ -351,8 +537,8 @@ skills:
   - comp
   bullets:
   - Pass and then move to a new supporting position
-  - Offer a clear passing option when a teammate has the ball
-  - 'Begin understanding basic spacing: not standing directly behind defenders'
+  - Get in front of goal when the ball is wide
+  - From a wide spot, pass along the ground to a teammate in front of goal
 - id: u12-b2-passing-movement-dev-comp
   age: u12
   block: B2
@@ -362,8 +548,8 @@ skills:
   - comp
   bullets:
   - Pass with purpose and move to unbalance defenders
-  - Maintain spacing to create passing lanes and angles
-  - Support play at appropriate distances to keep possession alive
+  - Look up before crossing and pick out a teammate
+  - Fill a different space in front of goal than your teammate
 - id: u12-b2-passing-movement-app-comp
   age: u12
   block: B2
@@ -372,9 +558,9 @@ skills:
   tracks:
   - comp
   bullets:
-  - Anticipate as the third player who will receive after a pass between two teammates
-  - Switch positions with a teammate to lose a direct opponent
-  - Time the run past the ball to overload wide
+  - Time an overlapping run to make a 2v1 out wide
+  - Cross on the ground or in the air, based on where runners and defenders are
+  - Time the run so you meet the cross moving toward goal
 - id: u12-b2-decision-making-intro-comp
   age: u12
   block: B2
@@ -385,7 +571,6 @@ skills:
   bullets:
   - Recognize when playing with a teammate is safer than dribbling
   - Choose simple combinations over individual actions when prompted
-  - Decisions are deliberate and often reactive
 - id: u12-b2-decision-making-dev-comp
   age: u12
   block: B2
@@ -396,7 +581,7 @@ skills:
   bullets:
   - Choose when to combine vs. when to carry the ball
   - Begin using teammates to break pressure or advance play
-  - Decisions are quicker and more connected to team shape
+  - Pass to a teammate in a better spot to score instead of forcing the shot
 - id: u12-b2-decision-making-app-comp
   age: u12
   block: B2
@@ -441,6 +626,67 @@ skills:
   - Anticipate transitions before possession is fully lost
   - 'Read opponents'' next actions: pass, dribble, shot'
   - Maintain awareness of teammates and space while pressing
+- id: u12-b3-covering-intro-comp
+  age: u12
+  block: B3
+  area: Covering
+  level: intro
+  tracks:
+  - comp
+  bullets:
+  - Recognize the importance of helping teammates defend
+  - Cover the presser at an angle that also blocks a pass
+  - Pick up the most dangerous opponent near you and stay goal-side
+- id: u12-b3-covering-dev-comp
+  age: u12
+  block: B3
+  area: Covering
+  level: dev
+  tracks:
+  - comp
+  bullets:
+  - Provide cover at appropriate distance and angle
+  - Mark close enough to reach the pass first
+- id: u12-b3-covering-app-comp
+  age: u12
+  block: B3
+  area: Covering
+  level: app
+  tracks:
+  - comp
+  bullets:
+  - Adjust your cover as the press moves, and step in when it's beaten
+  - Swap marks with a teammate without leaving anyone free
+- id: u12-b3-shape-line-management-intro-comp
+  age: u12
+  block: B3
+  area: Shape & Line Management
+  level: intro
+  tracks:
+  - comp
+  bullets:
+  - Stay connected to the players next to you as the ball moves
+  - Close the middle together, with midfield and back line connected
+- id: u12-b3-shape-line-management-dev-comp
+  age: u12
+  block: B3
+  area: Shape & Line Management
+  level: dev
+  tracks:
+  - comp
+  bullets:
+  - Shift as a unit toward the ball
+  - Keep play on one side so they can't switch it
+- id: u12-b3-shape-line-management-app-comp
+  age: u12
+  block: B3
+  area: Shape & Line Management
+  level: app
+  tracks:
+  - comp
+  bullets:
+  - Support pressing teammates with compact shape
+  - Move the line up together when the ball goes backward
 - id: u12-b3-defensive-decision-making-intro-comp
   age: u12
   block: B3
@@ -451,10 +697,10 @@ skills:
   bullets:
   - Understand when to press vs. delay
   - Begin to recover goal-side when beaten
-  - Recognize the importance of helping teammates defend
   - Apply basic pressure to slow the attacker
   - Approach the ball under control, not diving in
   - Adjust body shape to show play away from goal
+  - Close down the wide player before the cross comes
 - id: u12-b3-defensive-decision-making-dev-comp
   age: u12
   block: B3
@@ -464,9 +710,9 @@ skills:
   - comp
   bullets:
   - Decide when to step, delay, or recover
-  - Shift as a unit toward the ball
   - Deny penetration and force play into less dangerous areas
   - Apply controlled pressure to deny forward play
+  - Block the cross without letting the player cut inside
 - id: u12-b3-defensive-decision-making-app-comp
   age: u12
   block: B3
@@ -479,6 +725,43 @@ skills:
   - Recognize when to press high vs. recover shape
   - Protect the goal first while looking for moments to regain possession
   - 'Apply pressure with clear defensive intent: win, delay, or force error'
+- id: u12-b3-denying-the-finish-intro
+  age: u12
+  block: B3
+  area: Denying the Finish
+  level: intro
+  tracks:
+  - comp
+  - rec
+  bullets:
+  - Stand side-on so you can see the ball and your opponent
+  - Check the ball, your teammates and the runners before you step
+  - Hold your ground until help arrives, then go win it
+  - Block the shot when the opponent is in a scoring position
+- id: u12-b3-denying-the-finish-dev-comp
+  age: u12
+  block: B3
+  area: Denying the Finish
+  level: dev
+  tracks:
+  - comp
+  bullets:
+  - Intercept passes by anticipating rather than reacting
+  - Judge the distance from goal before committing to challenge
+  - When outnumbered, cut off the pass and make the dribbler beat you alone
+  - Stay low and balanced, ready to go either way
+- id: u12-b3-denying-the-finish-app-comp
+  age: u12
+  block: B3
+  area: Denying the Finish
+  level: app
+  tracks:
+  - comp
+  bullets:
+  - Block shots and passes in critical moments
+  - Pick the moment to step in, then go all in on the block
+  - Win it, keep it, and find a teammate right away
+  - Cover the width of the goal as a group, with every runner picked up
 - id: u12-b4-perception-awareness-intro-comp
   age: u12
   block: B4
@@ -498,9 +781,9 @@ skills:
   tracks:
   - comp
   bullets:
-  - Understand the idea of playing fast vs. recovering
-  - Begin choosing action instead of freezing
-  - Learn that hesitation creates disadvantage
+  - Identify numbers-up or numbers-down situations
+  - Recognize when space is available to attack
+  - Anticipate transition moments before they fully occur
 - id: u12-b4-perception-awareness-app-comp
   age: u12
   block: B4
@@ -531,9 +814,9 @@ skills:
   tracks:
   - comp
   bullets:
-  - Identify numbers-up or numbers-down situations
-  - Recognize when space is available to attack
-  - Anticipate transition moments before they fully occur
+  - Understand the idea of playing fast vs. recovering
+  - Begin choosing action instead of freezing
+  - Learn that hesitation creates disadvantage
 - id: u12-b4-reaction-speed-app-comp
   age: u12
   block: B4
@@ -578,257 +861,3 @@ skills:
   - Choose speed or control at full speed based on the score and the picture
   - Decide between delaying the counterattack and pressing for the regain
   - Keep composure to find the player in a scoring position at speed
-- id: u12-b5-recognizing-the-moment-intro-comp
-  age: u12
-  block: B5
-  area: Recognizing the Moment
-  level: intro
-  tracks:
-  - comp
-  bullets:
-  - Identify when they are in shooting or final-pass range
-  - Notice goal location and basic pressure
-  - Recognize simple scoring opportunities
-- id: u12-b5-recognizing-the-moment-dev-comp
-  age: u12
-  block: B5
-  area: Recognizing the Moment
-  level: dev
-  tracks:
-  - comp
-  bullets:
-  - Read defender distance and goalkeeper position
-  - Distinguish between shooting, passing, or recycling
-  - Anticipate second-ball and rebound opportunities
-- id: u12-b5-recognizing-the-moment-app-comp
-  age: u12
-  block: B5
-  area: Recognizing the Moment
-  level: app
-  tracks:
-  - comp
-  bullets:
-  - Instantly recognize finishing moments at game speed
-  - 'Read game state: score, time, and risk before acting'
-  - Choose decisive actions under pressure without hesitation
-- id: u12-b5-preparation-body-shape-intro-comp
-  age: u12
-  block: B5
-  area: Preparation & Body Shape
-  level: intro
-  tracks:
-  - comp
-  bullets:
-  - Set body to face goal when receiving near the box
-  - Use a settling touch to prepare for a shot or pass
-  - Show basic balance before striking the ball
-- id: u12-b5-preparation-body-shape-dev-comp
-  age: u12
-  block: B5
-  area: Preparation & Body Shape
-  level: dev
-  tracks:
-  - comp
-  bullets:
-  - Adjust body shape to shoot with one or two touches
-  - Prepare for first-time finishes when appropriate
-  - Set feet and hips quickly as pressure arrives
-- id: u12-b5-preparation-body-shape-app-comp
-  age: u12
-  block: B5
-  area: Preparation & Body Shape
-  level: app
-  tracks:
-  - comp
-  bullets:
-  - Prepare body before the ball arrives at full speed
-  - Adjust technique mid-action when space closes
-  - Finish effectively while moving or off-balance
-- id: u12-b5-executing-final-actions-intro-comp
-  age: u12
-  block: B5
-  area: Executing Final Actions
-  level: intro
-  tracks:
-  - comp
-  bullets:
-  - Use inside foot or simple laces technique to finish
-  - Complete uncontested headers or rebounds
-  - Execute basic cutbacks or square passes
-- id: u12-b5-executing-final-actions-dev-comp
-  age: u12
-  block: B5
-  area: Executing Final Actions
-  level: dev
-  tracks:
-  - comp
-  bullets:
-  - Finish under light-to-moderate defensive pressure
-  - Execute volleys and half-volleys in live play
-  - Choose placement vs. power based on situation
-- id: u12-b5-executing-final-actions-app-comp
-  age: u12
-  block: B5
-  area: Executing Final Actions
-  level: app
-  tracks:
-  - comp
-  bullets:
-  - Finish through contact and tight windows
-  - Convert chances with minimal time and space
-  - Execute decisive actions consistently in game chaos
-- id: u12-b5-composure-ownership-intro-comp
-  age: u12
-  block: B5
-  area: Composure & Ownership
-  level: intro
-  tracks:
-  - comp
-  bullets:
-  - Willing to shoot or play the final pass
-  - Accept missed chances without frustration
-  - Reset quickly after attempts
-- id: u12-b5-composure-ownership-dev-comp
-  age: u12
-  block: B5
-  area: Composure & Ownership
-  level: dev
-  tracks:
-  - comp
-  bullets:
-  - Stay composed as pressure and stakes increase
-  - Take responsibility for decisive moments
-  - Respond positively after success or failure
-- id: u12-b5-composure-ownership-app-comp
-  age: u12
-  block: B5
-  area: Composure & Ownership
-  level: app
-  tracks:
-  - comp
-  bullets:
-  - Maintain composure in high-pressure game moments
-  - Influence teammates emotionally and tactically
-  - Show leadership late in games
-- id: u12-b1-driving-intro
-  age: u12
-  block: B1
-  area: Driving
-  level: intro
-  tracks:
-  - rec
-  bullets:
-  - Drive into open space at speed
-  - Accelerate past a defender after a change of direction
-- id: u12-b1-decision-making-intro
-  age: u12
-  block: B1
-  area: Decision-Making
-  level: intro
-  tracks:
-  - rec
-  bullets:
-  - Choose between taking on a defender and passing
-- id: u12-b1-passing-intro-comp
-  age: u12
-  block: B1
-  area: Passing
-  level: intro
-  tracks:
-  - comp
-  bullets:
-  - Complete short passes with correct surface
-  - Attempt to pass to open teammates rather than defaulting forward
-- id: u12-b1-controlling-intro-comp
-  age: u12
-  block: B1
-  area: Controlling
-  level: intro
-  tracks:
-  - comp
-  bullets:
-  - Receive the ball with intent to control first
-- id: u12-b1-passing-dev-comp
-  age: u12
-  block: B1
-  area: Passing
-  level: dev
-  tracks:
-  - comp
-  bullets:
-  - Weight and pace the pass so the teammate can continue without slowing down
-  - Avoid passing to a teammate surrounded by two or more opponents
-- id: u12-b1-controlling-dev-comp
-  age: u12
-  block: B1
-  area: Controlling
-  level: dev
-  tracks:
-  - comp
-  bullets:
-  - Receive on the bounce or from the air with a soft first touch
-- id: u12-b1-passing-app-comp
-  age: u12
-  block: B1
-  area: Passing
-  level: app
-  tracks:
-  - comp
-  bullets:
-  - Play the right pass at the right speed and time under active pressure
-  - Play a long pass in the air to a teammate in space
-  - Play first time when the picture demands it and the pass can be accurate
-- id: u12-b3-covering-dev-comp
-  age: u12
-  block: B3
-  area: Covering
-  level: dev
-  tracks:
-  - comp
-  bullets:
-  - Provide cover at appropriate distance and angle
-- id: u12-b3-denying-the-finish-dev-comp
-  age: u12
-  block: B3
-  area: Denying the Finish
-  level: dev
-  tracks:
-  - comp
-  bullets:
-  - Intercept passes by anticipating rather than reacting
-  - Judge the distance from goal before committing to challenge
-  - Isolate the player on the ball when you can, 2v1 to 1v1
-  - 'Take a good defensive posture: on your toes, knees bent, staggered stance, eyes on the ball'
-- id: u12-b3-shape-line-management-app-comp
-  age: u12
-  block: B3
-  area: Shape & Line Management
-  level: app
-  tracks:
-  - comp
-  bullets:
-  - Support pressing teammates with compact shape
-- id: u12-b3-denying-the-finish-app-comp
-  age: u12
-  block: B3
-  area: Denying the Finish
-  level: app
-  tracks:
-  - comp
-  bullets:
-  - Block shots and passes in critical moments
-  - Engage when the chance comes and commit fully to block the attempt
-  - Keep the ball after stealing it and play on in one touch to a teammate
-- id: u12-b3-denying-the-finish-intro
-  age: u12
-  block: B3
-  area: Denying the Finish
-  level: intro
-  tracks:
-  - comp
-  - rec
-  bullets:
-  - Turn your shoulders and hips 45 to 90 degrees toward your own goal
-  - Look for the ball, the nearest teammates and the nearest opponents in relation to your goal
-  - Stay patient and do not commit too early, wait for teammates
-  - Block the shot when the opponent is in a scoring position
