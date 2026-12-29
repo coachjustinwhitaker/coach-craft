@@ -5443,48 +5443,98 @@
    },
    "skills": [
     {
-     "id": "u6-d-move-with-the-ball-intro",
+     "id": "u6-b1-perception-preparation-intro",
      "age": "u6",
-     "block": "D",
-     "area": "Move with the ball",
-     "level": "intro",
-     "tracks": [
-      "rec"
-     ],
-     "bullets": [
-      "Keep the ball close",
-      "Use your feet to take it with you",
-      "Run toward the ball instead of away from it"
-     ]
-    },
-    {
-     "id": "u6-d-heads-up-intro",
-     "age": "u6",
-     "block": "D",
-     "area": "Heads up",
+     "block": "B1",
+     "area": "Perception & Preparation",
      "level": "intro",
      "tracks": [
       "rec"
      ],
      "bullets": [
       "See what is around you",
-      "Find space",
-      "See your teammates"
+      "Know which goal is yours to score in"
      ]
     },
     {
-     "id": "u6-d-have-fun-intro",
+     "id": "u6-b1-controlling-intro",
      "age": "u6",
-     "block": "D",
-     "area": "Have fun",
+     "block": "B1",
+     "area": "Controlling",
      "level": "intro",
      "tracks": [
       "rec"
      ],
      "bullets": [
-      "Smile, laugh and make noise while playing",
-      "Celebrate every goal",
-      "Show up excited for the next session"
+      "Keep the ball close to your feet",
+      "Stop the ball with your foot"
+     ]
+    },
+    {
+     "id": "u6-b1-protecting-intro",
+     "age": "u6",
+     "block": "B1",
+     "area": "Protecting",
+     "level": "intro",
+     "tracks": [
+      "rec"
+     ],
+     "bullets": [
+      "Turn the ball away from someone chasing you"
+     ]
+    },
+    {
+     "id": "u6-b1-driving-intro",
+     "age": "u6",
+     "block": "B1",
+     "area": "Driving",
+     "level": "intro",
+     "tracks": [
+      "rec"
+     ],
+     "bullets": [
+      "Take the ball with you instead of kicking it away",
+      "Run fast with the ball when there is space"
+     ]
+    },
+    {
+     "id": "u6-b1-dribbling-intro",
+     "age": "u6",
+     "block": "B1",
+     "area": "Dribbling",
+     "level": "intro",
+     "tracks": [
+      "rec"
+     ],
+     "bullets": [
+      "Go around things with the ball",
+      "Change direction with the ball"
+     ]
+    },
+    {
+     "id": "u6-b1-shooting-intro",
+     "age": "u6",
+     "block": "B1",
+     "area": "Shooting",
+     "level": "intro",
+     "tracks": [
+      "rec"
+     ],
+     "bullets": [
+      "Kick the ball at the goal every chance you get"
+     ]
+    },
+    {
+     "id": "u6-b1-moving-intro",
+     "age": "u6",
+     "block": "B1",
+     "area": "Moving",
+     "level": "intro",
+     "tracks": [
+      "rec"
+     ],
+     "bullets": [
+      "Run, hop, skip, jump and stop under control"
      ]
     }
    ],
