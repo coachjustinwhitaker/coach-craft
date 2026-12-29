@@ -1,4 +1,13 @@
 skills:
+- id: u8-b1-perception-preparation-intro
+  age: u8
+  block: B1
+  area: Perception & Preparation
+  level: intro
+  tracks:
+  - rec
+  bullets:
+  - Look up for the ball and the goal while moving
 - id: u8-b1-controlling-intro
   age: u8
   block: B1
@@ -8,8 +17,7 @@ skills:
   - rec
   bullets:
   - Settle the ball close to the body with small touches
-  - Receive short passes from 5 to 10 yards
-  - Keep the ball close after receiving so the next touch is easy
+  - Receive a short pass from up to 10 yards
 - id: u8-b1-protecting-intro
   age: u8
   block: B1
@@ -18,8 +26,7 @@ skills:
   tracks:
   - rec
   bullets:
-  - Put the body between the ball and the opponent
-  - Keep the ball on the far foot from the opponent
+  - Use your body to hide the ball from a defender
   - Keep the ball safe until a good option opens
 - id: u8-b1-driving-intro
   age: u8
@@ -30,7 +37,6 @@ skills:
   - rec
   bullets:
   - Push the ball a few steps ahead and run with it
-  - Keep the ball within a few steps of the body
   - Drive into open space
 - id: u8-b1-dribbling-intro
   age: u8
@@ -40,8 +46,8 @@ skills:
   tracks:
   - rec
   bullets:
-  - Take the ball past an opponent with a change of direction or speed
   - Try a move when an opponent is close
+  - Get past a defender by changing speed or direction
   - Use both feet
 - id: u8-b1-passing-intro
   age: u8
@@ -51,9 +57,8 @@ skills:
   tracks:
   - rec
   bullets:
-  - Play short passes to a teammate's feet or into space
+  - Pass short, to a teammate's feet or into space
   - Pass with the inside of the foot
-  - Pass and keep moving
 - id: u8-b1-shooting-intro
   age: u8
   block: B1
@@ -62,20 +67,27 @@ skills:
   tracks:
   - rec
   bullets:
-  - Strike the ball on goal from short range
+  - Shoot from close in, up to about 10 yards
   - Shoot when in range instead of passing up the chance
-  - Follow the ball after the shot
-- id: u8-b1-perception-preparation-intro
+  - Chase your shot for the rebound
+- id: u8-b1-decision-making-intro
   age: u8
   block: B1
+  area: Decision-Making
+  level: intro
+  tracks:
+  - rec
+  bullets:
+  - Look first, then decide
+- id: u8-b2-perception-preparation-intro
+  age: u8
+  block: B2
   area: Perception & Preparation
   level: intro
   tracks:
   - rec
   bullets:
-  - Look up for the ball and the goal while moving
-  - Build the habit once ball comfort is there
-  - Look first, then decide
+  - Look up and find a teammate in open space
 - id: u8-b2-supporting-intro
   age: u8
   block: B2
@@ -85,8 +97,8 @@ skills:
   - rec
   bullets:
   - Spread out instead of bunching around the ball
-  - Find open space with no opponent and no teammate in it
-  - Look at the player with the ball so they can find you
+  - Find a spot where nobody else is standing
+  - Watch the player with the ball so they can find you
 - id: u8-b2-passing-movement-intro
   age: u8
   block: B2
@@ -95,9 +107,7 @@ skills:
   tracks:
   - rec
   bullets:
-  - Look up and find a teammate in open space
-  - Pass to the teammate's feet or into space with the right pace
-  - Move to a new spot after passing
+  - Pass and keep moving
 - id: u8-b2-decision-making-intro
   age: u8
   block: B2
@@ -108,4 +118,3 @@ skills:
   bullets:
   - Choose between dribbling and passing in the game
   - Pass when a teammate is free and the dribble is blocked
-  - Celebrate a pass that leads to a goal
