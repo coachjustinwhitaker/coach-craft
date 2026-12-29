@@ -6558,9 +6558,8 @@
       "comp"
      ],
      "bullets": [
-      "Look for the ball, teammates and the goal before receiving",
-      "Open the body so the field is in view when the ball arrives",
-      "Keep the head up while driving and dribbling"
+      "Look around for teammates and the goal before the ball arrives",
+      "Open the body so the field is in view when the ball arrives"
      ]
     },
     {
@@ -6575,7 +6574,7 @@
      ],
      "bullets": [
       "Receive passes from up to 20 yards with a soft first touch",
-      "Move toward the ball when an opponent is close",
+      "Go meet the ball when a defender is close",
       "Take the first touch toward goal when the way is open"
      ]
     },
@@ -6590,9 +6589,38 @@
       "comp"
      ],
      "bullets": [
-      "Shield the ball with the body between the ball and the opponent",
-      "Keep the ball away from the opponent's feet",
+      "Use your body to keep the defender from reaching the ball",
       "Hold the ball until a teammate is open"
+     ]
+    },
+    {
+     "id": "u10-b1-driving-intro",
+     "age": "u10",
+     "block": "B1",
+     "area": "Driving",
+     "level": "intro",
+     "tracks": [
+      "rec",
+      "comp"
+     ],
+     "bullets": [
+      "Push the ball a few steps ahead and keep it within reach",
+      "Keep your head up while you run with it"
+     ]
+    },
+    {
+     "id": "u10-b1-dribbling-intro",
+     "age": "u10",
+     "block": "B1",
+     "area": "Dribbling",
+     "level": "intro",
+     "tracks": [
+      "rec",
+      "comp"
+     ],
+     "bullets": [
+      "Take on a defender by changing speed or direction",
+      "Dribble when beating the defender leads to a chance"
      ]
     },
     {
@@ -6606,9 +6634,9 @@
       "comp"
      ],
      "bullets": [
-      "Pass to a teammate's feet or into space from 5 to 20 yards",
-      "Look at the teammate while passing",
-      "Pass so the receiver can continue forward"
+      "Pass up to 20 yards, to feet or into space",
+      "Look up at your teammate before you pass",
+      "Pass so your teammate can keep going forward"
      ]
     },
     {
@@ -6622,9 +6650,37 @@
       "comp"
      ],
      "bullets": [
-      "Shoot on goal from short and medium range",
+      "Shoot from close in and from up to about 20 yards",
       "Use the laces for power and the inside of the foot for placement",
-      "Follow the ball after the shot"
+      "Chase your shot for the rebound"
+     ]
+    },
+    {
+     "id": "u10-b1-decision-making-intro",
+     "age": "u10",
+     "block": "B1",
+     "area": "Decision-Making",
+     "level": "intro",
+     "tracks": [
+      "rec",
+      "comp"
+     ],
+     "bullets": [
+      "Go forward when the way is open, protect the ball when it isn't"
+     ]
+    },
+    {
+     "id": "u10-b2-perception-preparation-intro",
+     "age": "u10",
+     "block": "B2",
+     "area": "Perception & Preparation",
+     "level": "intro",
+     "tracks": [
+      "rec",
+      "comp"
+     ],
+     "bullets": [
+      "Notice when a teammate is free and a 2v1 is possible"
      ]
     },
     {
@@ -6638,9 +6694,24 @@
       "comp"
      ],
      "bullets": [
-      "Find open space and show the player with the ball you are available",
-      "Spread out to make the field big",
-      "Move to a new spot after passing"
+      "Find open space and let the passer know you're open",
+      "Use the whole field so there is room to play",
+      "Move away from the player marking you to get open"
+     ]
+    },
+    {
+     "id": "u10-b2-technique-for-combination-play-intro",
+     "age": "u10",
+     "block": "B2",
+     "area": "Technique for Combination Play",
+     "level": "intro",
+     "tracks": [
+      "rec",
+      "comp"
+     ],
+     "bullets": [
+      "Drive at one defender, then pass to the free teammate",
+      "Pass into feet so the teammate can play it back"
      ]
     },
     {
@@ -6655,24 +6726,7 @@
      ],
      "bullets": [
       "Pass to a teammate and run into space for the return",
-      "Pass into feet so the teammate can play it back",
-      "Keep moving after the pass"
-     ]
-    },
-    {
-     "id": "u10-b2-technique-for-combination-play-intro",
-     "age": "u10",
-     "block": "B2",
-     "area": "Technique for Combination Play",
-     "level": "intro",
-     "tracks": [
-      "rec",
-      "comp"
-     ],
-     "bullets": [
-      "Notice when a teammate is free and a 2v1 is possible",
-      "Drive at one defender, then pass to the free teammate",
-      "Celebrate passes that beat a defender"
+      "Move to a new spot after passing"
      ]
     },
     {
@@ -6686,28 +6740,25 @@
       "comp"
      ],
      "bullets": [
-      "Choose between dribbling and passing in the game",
       "Pass to a free teammate when the dribble is closed",
+      "Near goal, find the teammate who can score",
       "Talk to teammates with simple calls"
      ]
     },
     {
-     "id": "u10-b3-defensive-decision-making-intro",
+     "id": "u10-b3-perception-preparation-intro",
      "age": "u10",
      "block": "B3",
-     "area": "Defensive Decision-Making",
+     "area": "Perception & Preparation",
      "level": "intro",
      "tracks": [
       "rec",
       "comp"
      ],
      "bullets": [
-      "Run to the player with the ball to stop them from scanning and passing forward",
-      "Slow down as you arrive so you do not get dribbled past",
-      "Go in to win the ball when the moment is right",
-      "Slow the ball carrier down when a teammate is not ready to help",
-      "Stay between the ball and the goal",
-      "Stand with the body at an angle to the goal you are protecting"
+      "React right away when the ball is lost",
+      "Find the ball, then the opponent closest to you",
+      "Know where you are on the field and who is around you"
      ]
     },
     {
@@ -6723,10 +6774,9 @@
      "bullets": [
       "Stand behind the pressing teammate at a good distance",
       "Be ready to press if they are beaten",
-      "Block the passing option nearest to the ball",
+      "Block the pass closest to the ball",
       "Stay close to the opponent in your area",
-      "Keep your body between the opponent and the goal",
-      "Stay close enough to stop an easy pass to them"
+      "Stay goal-side of the opponent you're marking"
      ]
     },
     {
@@ -6740,9 +6790,29 @@
       "comp"
      ],
      "bullets": [
-      "Stay close to your teammates when the other team has the ball",
+      "Compress and stay close to your teammates when the other team has the ball",
+      "Defend when the other team has the ball, whatever position you play",
       "Run back goal-side when the ball is lost",
       "Close the middle of the field first"
+     ]
+    },
+    {
+     "id": "u10-b3-defensive-decision-making-intro",
+     "age": "u10",
+     "block": "B3",
+     "area": "Defensive Decision-Making",
+     "level": "intro",
+     "tracks": [
+      "rec",
+      "comp"
+     ],
+     "bullets": [
+      "Get to the player with the ball fast to stop the forward pass",
+      "Slow down as you arrive so you do not get dribbled past",
+      "Hold the attacker up when help isn't there yet",
+      "Stay between the ball and the goal",
+      "Go in to win the ball when the moment is right",
+      "Get out to a wide player before they cross"
      ]
     },
     {
@@ -6756,40 +6826,10 @@
       "comp"
      ],
      "bullets": [
-      "Get narrow and close the center near goal",
-      "Stop the cross and block the shot",
+      "Protect the middle when the ball is near your goal",
+      "Get your body in front of the shot",
       "Stay on your feet until the shot is taken",
-      "Turn your shoulders and hips 45 to 90 degrees toward your own goal",
-      "Look for the ball, the nearest teammates and the nearest opponents in relation to your goal"
-     ]
-    },
-    {
-     "id": "u10-b1-driving-intro",
-     "age": "u10",
-     "block": "B1",
-     "area": "Driving",
-     "level": "intro",
-     "tracks": [
-      "rec",
-      "comp"
-     ],
-     "bullets": [
-      "Push the ball a few steps ahead and keep it within reach"
-     ]
-    },
-    {
-     "id": "u10-b1-dribbling-intro",
-     "age": "u10",
-     "block": "B1",
-     "area": "Dribbling",
-     "level": "intro",
-     "tracks": [
-      "rec",
-      "comp"
-     ],
-     "bullets": [
-      "Take on an opponent with a change of pace or direction",
-      "Dribble when it creates danger on goal"
+      "Stand so you can see the ball and your opponent"
      ]
     }
    ],
