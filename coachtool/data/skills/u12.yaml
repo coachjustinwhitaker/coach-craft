@@ -861,3 +861,34 @@ skills:
   - Choose speed or control at full speed based on the score and the picture
   - Decide between delaying the counterattack and pressing for the regain
   - Keep composure to find the player in a scoring position at speed
+- id: u12-b1-moving-intro
+  age: u12
+  block: B1
+  area: Moving
+  level: intro
+  tracks:
+  - rec
+  - comp
+  bullets:
+  - Speed up and slow down under control
+  - Land softly with bent knees
+- id: u12-b1-moving-dev
+  age: u12
+  block: B1
+  area: Moving
+  level: dev
+  tracks:
+  - comp
+  bullets:
+  - Take short, fast first steps
+  - Slow down and change direction without losing balance
+  - Jump, land on one foot and hold it
+- id: u12-b1-moving-app
+  age: u12
+  block: B1
+  area: Moving
+  level: app
+  tracks:
+  - comp
+  bullets:
+  - Speed up, stop and turn at game speed against an opponent

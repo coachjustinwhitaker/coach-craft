@@ -118,3 +118,14 @@ skills:
   bullets:
   - Choose between dribbling and passing in the game
   - Pass when a teammate is free and the dribble is blocked
+- id: u8-b1-moving-intro
+  age: u8
+  block: B1
+  area: Moving
+  level: intro
+  tracks:
+  - rec
+  bullets:
+  - Run, skip, hop, jump and land under control
+  - Start, stop and turn quickly
+  - Move in a crowd without running into anyone
