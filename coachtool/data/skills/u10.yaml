@@ -405,3 +405,25 @@ skills:
   - Choose between blocking the shot and staying goal-side
   - Step in when the attacker is about to shoot
   - Cover the near post area when the ball is wide
+- id: u10-b1-moving-intro
+  age: u10
+  block: B1
+  area: Moving
+  level: intro
+  tracks:
+  - rec
+  - comp
+  bullets:
+  - Start fast and stop under control
+  - Bend your knees to change direction
+  - Land softly on two feet
+- id: u10-b1-moving-dev
+  age: u10
+  block: B1
+  area: Moving
+  level: dev
+  tracks:
+  - comp
+  bullets:
+  - React fast to a call, the ball or an opponent
+  - Hop and land on one foot without losing balance
